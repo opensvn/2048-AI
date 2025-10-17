@@ -9,3 +9,7 @@ The algorithm is iterative deepening depth first alpha-beta search. The evaluati
 You can tweak the thinking time via global var `animationDelay`. Higher = more time/deeper search.
 
 It achieves success rate of about 90% in my testing.
+
+## Documentation
+
+For a detailed overview of the project structure and AI implementation, see [ARCHITECTURE.md](ARCHITECTURE.md).
